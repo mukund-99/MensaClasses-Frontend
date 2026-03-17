@@ -1,0 +1,25 @@
+.whychoose_icons{
+    height:90px;
+    width:90px;
+    background-color:#661e92 ;
+    border-radius:50%;
+    border:5px solid white;
+    outline: 1px solid #661e92;
+}
+.about_bg{
+    height:150px;
+    width:100%;
+    float:left;
+    background-image:url('https://mensaclasses.com/images/blu_stripes.jpg');
+}
+
+.contact_area{
+    height:500px;
+    width:100%;
+    float:left;
+    background-color:#ffde59;
+    background-image:url('https://mensaclasses.com/images/about-us-y.jpg');
+    background-size:cover;
+    background-position:15px 0px;
+    background-repeat:no-repeat;
+}
